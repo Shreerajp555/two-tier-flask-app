@@ -21,7 +21,7 @@ services:
       timeout: 5s
 
   flaskapp:
-    image: shreerajp555/two-tier-flask-app:latest
+    image: shreerajp555/jenkins-flask-app:latest
     container_name: flaskapp
     environment:
       MYSQL_HOST: mysql
